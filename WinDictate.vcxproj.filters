@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="App &amp; Core">
+      <UniqueIdentifier>{C1D2E3F4-1111-4444-8888-100000000001}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Audio &amp; DSP">
+      <UniqueIdentifier>{C1D2E3F4-1111-4444-8888-100000000002}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Neural Speech &amp; Models">
+      <UniqueIdentifier>{C1D2E3F4-1111-4444-8888-100000000003}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="OS Integration (Hotkeys &amp; Typing)">
+      <UniqueIdentifier>{C1D2E3F4-1111-4444-8888-100000000004}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UI (Direct2D Studio &amp; macOS HUD)">
+      <UniqueIdentifier>{C1D2E3F4-1111-4444-8888-100000000005}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resources">
+      <UniqueIdentifier>{C1D2E3F4-1111-4444-8888-100000000006}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\main.cpp">
+      <Filter>App &amp; Core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Settings.cpp">
+      <Filter>App &amp; Core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\AudioCapture.cpp">
+      <Filter>Audio &amp; DSP</Filter>
+    </ClCompile>
+    <ClCompile Include="src\WavUtils.cpp">
+      <Filter>Audio &amp; DSP</Filter>
+    </ClCompile>
+    <ClCompile Include="src\SpeechEngine.cpp">
+      <Filter>Neural Speech &amp; Models</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ModelManager.cpp">
+      <Filter>Neural Speech &amp; Models</Filter>
+    </ClCompile>
+    <ClCompile Include="src\GlobalHotkey.cpp">
+      <Filter>OS Integration (Hotkeys &amp; Typing)</Filter>
+    </ClCompile>
+    <ClCompile Include="src\TextInjector.cpp">
+      <Filter>OS Integration (Hotkeys &amp; Typing)</Filter>
+    </ClCompile>
+    <ClCompile Include="src\MainWindow.cpp">
+      <Filter>UI (Direct2D Studio &amp; macOS HUD)</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FloatingHud.cpp">
+      <Filter>UI (Direct2D Studio &amp; macOS HUD)</Filter>
+    </ClCompile>
+    <ClCompile Include="src\AppIconGenerator.cpp">
+      <Filter>UI (Direct2D Studio &amp; macOS HUD)</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\Settings.h">
+      <Filter>App &amp; Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\AudioCapture.h">
+      <Filter>Audio &amp; DSP</Filter>
+    </ClInclude>
+    <ClInclude Include="src\WavUtils.h">
+      <Filter>Audio &amp; DSP</Filter>
+    </ClInclude>
+    <ClInclude Include="src\SpeechEngine.h">
+      <Filter>Neural Speech &amp; Models</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ModelManager.h">
+      <Filter>Neural Speech &amp; Models</Filter>
+    </ClInclude>
+    <ClInclude Include="src\GlobalHotkey.h">
+      <Filter>OS Integration (Hotkeys &amp; Typing)</Filter>
+    </ClInclude>
+    <ClInclude Include="src\TextInjector.h">
+      <Filter>OS Integration (Hotkeys &amp; Typing)</Filter>
+    </ClInclude>
+    <ClInclude Include="src\MainWindow.h">
+      <Filter>UI (Direct2D Studio &amp; macOS HUD)</Filter>
+    </ClInclude>
+    <ClInclude Include="src\FloatingHud.h">
+      <Filter>UI (Direct2D Studio &amp; macOS HUD)</Filter>
+    </ClInclude>
+    <ClInclude Include="src\AppIconGenerator.h">
+      <Filter>UI (Direct2D Studio &amp; macOS HUD)</Filter>
+    </ClInclude>
+    <ClInclude Include="src\resource.h">
+      <Filter>Resources</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="src\WinDictate.rc">
+      <Filter>Resources</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="src\app.ico">
+      <Filter>Resources</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.manifest">
+      <Filter>Resources</Filter>
+    </None>
+    <None Include="ARCHITECTURE.md" />
+    <None Include="README.md" />
+  </ItemGroup>
+</Project>

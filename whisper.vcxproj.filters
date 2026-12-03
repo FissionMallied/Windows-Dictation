@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="whisper">
+      <UniqueIdentifier>{A1E92140-3B2F-4F29-8387-10A2B3C4D501}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ggml">
+      <UniqueIdentifier>{A1E92140-3B2F-4F29-8387-10A2B3C4D502}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ggml-cpu">
+      <UniqueIdentifier>{A1E92140-3B2F-4F29-8387-10A2B3C4D503}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Headers">
+      <UniqueIdentifier>{A1E92140-3B2F-4F29-8387-10A2B3C4D504}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\generated\ggml-version.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="third_party\whisper.cpp\include\whisper.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="third_party\whisper.cpp\src\whisper-arch.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="third_party\whisper.cpp\src\aneforge\whisper-aneforge.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="third_party\whisper.cpp\ggml\include\ggml.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="third_party\whisper.cpp\ggml\include\ggml-alloc.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="third_party\whisper.cpp\ggml\include\ggml-backend.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="third_party\whisper.cpp\ggml\include\ggml-cpu.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="third_party\whisper.cpp\ggml\include\ggml-cpp.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="third_party\whisper.cpp\ggml\include\ggml-opt.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="third_party\whisper.cpp\ggml\include\gguf.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="third_party\whisper.cpp\src\whisper.cpp">
+      <Filter>whisper</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\whisper.cpp\src\aneforge\whisper-aneforge.cpp">
+      <Filter>whisper</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml.c">
+      <Filter>ggml</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml.cpp">
+      <Filter>ggml</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-alloc.c">
+      <Filter>ggml</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-backend.cpp">
+      <Filter>ggml</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-backend-meta.cpp">
+      <Filter>ggml</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-backend-dl.cpp">
+      <Filter>ggml</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-backend-reg.cpp">
+      <Filter>ggml</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-opt.cpp">
+      <Filter>ggml</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-threading.cpp">
+      <Filter>ggml</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-quants.c">
+      <Filter>ggml</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\gguf.cpp">
+      <Filter>ggml</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-cpu\ggml-cpu.c">
+      <Filter>ggml-cpu</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-cpu\ggml-cpu.cpp">
+      <Filter>ggml-cpu</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-cpu\repack.cpp">
+      <Filter>ggml-cpu</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-cpu\hbm.cpp">
+      <Filter>ggml-cpu</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-cpu\quants.c">
+      <Filter>ggml-cpu</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-cpu\traits.cpp">
+      <Filter>ggml-cpu</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-cpu\amx\amx.cpp">
+      <Filter>ggml-cpu</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-cpu\amx\mmq.cpp">
+      <Filter>ggml-cpu</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-cpu\tiled\tiled.cpp">
+      <Filter>ggml-cpu</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-cpu\tiled\tiled-kernel.cpp">
+      <Filter>ggml-cpu</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-cpu\binary-ops.cpp">
+      <Filter>ggml-cpu</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-cpu\unary-ops.cpp">
+      <Filter>ggml-cpu</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-cpu\vec.cpp">
+      <Filter>ggml-cpu</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-cpu\ops.cpp">
+      <Filter>ggml-cpu</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-cpu\llamafile\sgemm.cpp">
+      <Filter>ggml-cpu</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-cpu\arch\x86\quants.c">
+      <Filter>ggml-cpu</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-cpu\arch\x86\repack.cpp">
+      <Filter>ggml-cpu</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,29 @@
+# Visual Studio build outputs, IDE caches, and user files
+build/
+.vs/
+x64/
+x86/
+*.user
+*.suo
+*.aps
+*.ipch
+*.pdb
+*.ilk
+*.obj
+*.tlog
+*.log
+
+# Local user configuration
+WinDictate.ini
+
+# Built self-extracting installer & temporary artifacts (>100 MB; rebuild with Build-Installer.cmd)
+WinDictate-Setup.exe
+WinDictate-Setup.exe.tmp
+*.tmp
+
+# Offline Whisper & Silero VAD model weights (downloaded automatically in-app via WinHTTP)
+models/*.bin
+models/*.part
+
+# Optional NVIDIA CUDA 11.8 + cuBLAS GPU plugin DLLs (~995 MB)
+cuda/

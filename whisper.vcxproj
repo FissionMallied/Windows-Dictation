@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{7B4E62D1-8F59-4D2A-9C31-1E5A8B740C12}</ProjectGuid>
+    <RootNamespace>whisper</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>false</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <OutDir>$(SolutionDir)build\lib\$(Configuration)\</OutDir>
+    <IntDir>$(SolutionDir)build\obj\whisper\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <OutDir>$(SolutionDir)build\lib\$(Configuration)\</OutDir>
+    <IntDir>$(SolutionDir)build\obj\whisper\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>false</SDLCheck>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <LanguageStandard_C>stdc11</LanguageStandard_C>
+      <EnableEnhancedInstructionSet>AdvancedVectorExtensions2</EnableEnhancedInstructionSet>
+      <OpenMPSupport>true</OpenMPSupport>
+      <ObjectFileName>$(IntDir)%(Filename)%(Extension).obj</ObjectFileName>
+      <AdditionalOptions>/utf-8 /wd4244 /wd4267 /wd4305 /wd4068 /wd4005 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalIncludeDirectories>$(SolutionDir)third_party\whisper.cpp\include;$(SolutionDir)third_party\whisper.cpp\src;$(SolutionDir)third_party\whisper.cpp\src\aneforge;$(SolutionDir)third_party\whisper.cpp\ggml\include;$(SolutionDir)third_party\whisper.cpp\ggml\src;$(SolutionDir)third_party\whisper.cpp\ggml\src\ggml-cpu;$(SolutionDir)src\generated;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>_SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING;_DEBUG;_LIB;_CRT_SECURE_NO_WARNINGS;NOMINMAX;_DISABLE_CONSTEXPR_MUTEX_CONSTRUCTOR;GGML_SCHED_MAX_COPIES=4;GGML_USE_CPU;GGML_USE_OPENMP;GGML_USE_CPU_REPACK;GGML_USE_LLAMAFILE;GGML_AVX2;GGML_FMA;GGML_F16C;__BMI2__;GGML_BMI2;WHISPER_VERSION="1.9.5";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Lib />
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>false</SDLCheck>
+      <Optimization>MaxSpeed</Optimization>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <LanguageStandard_C>stdc11</LanguageStandard_C>
+      <EnableEnhancedInstructionSet>AdvancedVectorExtensions2</EnableEnhancedInstructionSet>
+      <OpenMPSupport>true</OpenMPSupport>
+      <ObjectFileName>$(IntDir)%(Filename)%(Extension).obj</ObjectFileName>
+      <AdditionalOptions>/utf-8 /wd4244 /wd4267 /wd4305 /wd4068 /wd4005 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalIncludeDirectories>$(SolutionDir)third_party\whisper.cpp\include;$(SolutionDir)third_party\whisper.cpp\src;$(SolutionDir)third_party\whisper.cpp\src\aneforge;$(SolutionDir)third_party\whisper.cpp\ggml\include;$(SolutionDir)third_party\whisper.cpp\ggml\src;$(SolutionDir)third_party\whisper.cpp\ggml\src\ggml-cpu;$(SolutionDir)src\generated;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>_SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING;NDEBUG;_LIB;_CRT_SECURE_NO_WARNINGS;NOMINMAX;_DISABLE_CONSTEXPR_MUTEX_CONSTRUCTOR;GGML_SCHED_MAX_COPIES=4;GGML_USE_CPU;GGML_USE_OPENMP;GGML_USE_CPU_REPACK;GGML_USE_LLAMAFILE;GGML_AVX2;GGML_FMA;GGML_F16C;__BMI2__;GGML_BMI2;WHISPER_VERSION="1.9.5";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Lib />
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="src\generated\ggml-version.h" />
+    <ClInclude Include="third_party\whisper.cpp\include\whisper.h" />
+    <ClInclude Include="third_party\whisper.cpp\src\whisper-arch.h" />
+    <ClInclude Include="third_party\whisper.cpp\src\aneforge\whisper-aneforge.h" />
+    <ClInclude Include="third_party\whisper.cpp\ggml\include\ggml.h" />
+    <ClInclude Include="third_party\whisper.cpp\ggml\include\ggml-alloc.h" />
+    <ClInclude Include="third_party\whisper.cpp\ggml\include\ggml-backend.h" />
+    <ClInclude Include="third_party\whisper.cpp\ggml\include\ggml-cpu.h" />
+    <ClInclude Include="third_party\whisper.cpp\ggml\include\ggml-cpp.h" />
+    <ClInclude Include="third_party\whisper.cpp\ggml\include\ggml-opt.h" />
+    <ClInclude Include="third_party\whisper.cpp\ggml\include\gguf.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml.c" />
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml.cpp" />
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-alloc.c" />
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-backend.cpp" />
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-backend-meta.cpp" />
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-backend-dl.cpp" />
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-backend-reg.cpp" />
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-opt.cpp" />
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-threading.cpp" />
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-quants.c" />
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\gguf.cpp" />
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-cpu\ggml-cpu.c" />
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-cpu\ggml-cpu.cpp" />
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-cpu\repack.cpp" />
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-cpu\hbm.cpp" />
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-cpu\quants.c" />
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-cpu\traits.cpp" />
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-cpu\amx\amx.cpp" />
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-cpu\amx\mmq.cpp" />
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-cpu\tiled\tiled.cpp" />
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-cpu\tiled\tiled-kernel.cpp" />
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-cpu\binary-ops.cpp" />
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-cpu\unary-ops.cpp" />
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-cpu\vec.cpp" />
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-cpu\ops.cpp" />
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-cpu\llamafile\sgemm.cpp" />
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-cpu\arch\x86\quants.c">
+      <ObjectFileName>$(IntDir)x86_quants.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="third_party\whisper.cpp\ggml\src\ggml-cpu\arch\x86\repack.cpp">
+      <ObjectFileName>$(IntDir)x86_repack.cpp.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="third_party\whisper.cpp\src\whisper.cpp" />
+    <ClCompile Include="third_party\whisper.cpp\src\aneforge\whisper-aneforge.cpp" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
